@@ -1,0 +1,144 @@
+# index, name: Noema's parameters (tests/check_params.py)
+0	Arp On
+1	Arp Rate
+2	Arp Gate
+3	Chord
+4	Poly Chord
+5	Hold
+6	LFO1 Rate
+7	LFO1 Delay
+8	LFO2 Rate
+9	LFO2 Delay
+10	OSC1 Pitch Mod
+11	OSC1 PWM
+12	OSC2 Pitch Mod
+13	OSC2 Tone Mod
+14	OSC2 Pitch
+15	OSC2 Level
+16	Noise Level
+17	OSC1 Saw
+18	OSC1 Square
+19	OSC2 Sync
+20	Unison Detune
+21	VCF Freq
+22	VCF Res
+23	VCF Env
+24	VCF LFO
+25	VCF Kybd
+26	2 Pole
+27	Env Invert
+28	VCA Level
+29	HPF Freq
+30	Boost
+31	VCA Attack
+32	VCA Decay
+33	VCA Sustain
+34	VCA Release
+35	VCF Attack
+36	VCF Decay
+37	VCF Sustain
+38	VCF Release
+39	Mod Attack
+40	Mod Decay
+41	Mod Sustain
+42	Mod Release
+43	VCA Attack Curve
+44	VCA Decay Curve
+45	VCA Sustain Curve
+46	VCA Release Curve
+47	VCF Attack Curve
+48	VCF Decay Curve
+49	VCF Sustain Curve
+50	VCF Release Curve
+51	Mod Attack Curve
+52	Mod Decay Curve
+53	Mod Sustain Curve
+54	Mod Release Curve
+55	Env Select
+56	Curves
+57	Env A
+58	Env D
+59	Env S
+60	Env R
+61	Volume
+62	Portamento
+63	Octave
+64	Bend Range
+65	OSC1 Range
+66	OSC2 Range
+67	OSC1 PM Source
+68	PWM Source
+69	OSC2 PM Source
+70	Tone Mod Source
+71	Drift
+72	Key Reset
+73	LFO1 Wave
+74	LFO1 Key Sync
+75	LFO1 Mode
+76	LFO2 Wave
+77	LFO2 Key Sync
+78	LFO2 Mode
+79	VCF LFO Select
+80	VCF Velocity
+81	VCA Velocity
+82	Pan Spread
+83	Voice Mode
+84	Arp Mode
+85	Arp Octaves
+86	Arp Sync
+87	Mod 1 Source
+88	Mod 1 Dest
+89	Mod 1 Amount
+90	Mod 2 Source
+91	Mod 2 Dest
+92	Mod 2 Amount
+93	Mod 3 Source
+94	Mod 3 Dest
+95	Mod 3 Amount
+96	Mod 4 Source
+97	Mod 4 Dest
+98	Mod 4 Amount
+99	Mod 5 Source
+100	Mod 5 Dest
+101	Mod 5 Amount
+102	Mod 6 Source
+103	Mod 6 Dest
+104	Mod 6 Amount
+105	Mod 7 Source
+106	Mod 7 Dest
+107	Mod 7 Amount
+108	Mod 8 Source
+109	Mod 8 Dest
+110	Mod 8 Amount
+111	FX1 Type
+112	FX1 Mix
+113	FX1 Param 1
+114	FX1 Param 2
+115	FX2 Type
+116	FX2 Mix
+117	FX2 Param 1
+118	FX2 Param 2
+119	FX3 Type
+120	FX3 Mix
+121	FX3 Param 1
+122	FX3 Param 2
+123	FX4 Type
+124	FX4 Mix
+125	FX4 Param 1
+126	FX4 Param 2
+127	Voice 1
+128	Voice 2
+129	Voice 3
+130	Voice 4
+131	Voice 5
+132	Voice 6
+133	Voice 7
+134	Voice 8
+135	-/No
+136	+/Yes
+137	Bank/Down
+138	Bank/Up
+139	Program
+140	Program View
+141	FX Routing
+142	Arp Division

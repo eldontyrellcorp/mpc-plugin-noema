@@ -1,0 +1,17 @@
+{
+  "name": "Noema",
+  "manufacturer": "Stephane Schmitz",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "SkNM",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/noema-arm32.so",
+  "file64": "VST/noema-arm64.so",
+  "description": "Noema: an eight-voice analogue-style polysynth. Two band-limited oscillators (saw and PWM square, a sync-able pulse with tone mod), noise, a 4-pole or 2-pole resonant filter, three ADSR envelopes with curves, two LFOs with seven waves and delay, unison and mono, chord memory and poly chords, an arpeggiator on the MPC's tempo (1/1 to 1/32T), an eight-slot modulation matrix and four effect slots with 38 types (reverbs, delays, chorus, ensemble, phaser, pitch, rotary, EQ, compressor, amp and more) in four routings. 86 programs.",
+  "author": "Stephane Schmitz",
+  "url": "https://github.com/eldontyrellcorp/mpc-plugin-noema",
+  "license": "GPL-3.0-only"
+}
