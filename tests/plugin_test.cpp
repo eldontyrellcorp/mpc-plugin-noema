@@ -686,6 +686,18 @@ int main(int argc, char** argv)
         check(cost < 0.08, fmt("the cost, eight voices (unison) and three effects: %.2f %%", cost * 100));
     }
 
+    // ---------------------------------------------------------------- MIDI CC
+    {
+        Plug p;
+        p.render({{0.0, 0xB0, 3, 127}, {0.0, 0xB0, 5, 0}}, 0.05);
+        check(std::fabs(p.get(p.find("OSC2 Level")) - 1.0) < 0.01 && std::fabs(p.get(p.find("Portamento"))) < 0.01,
+              "CC 3 / CC 5 move OSC2 Level and Portamento");
+        p.render({{0.0, 0xB0, 3, 64}}, 0.05);
+        check(std::fabs(p.get(p.find("OSC2 Level")) - 64.0 / 127.0) < 0.01, "CC 3 at 64 is half");
+        p.render({{0.0, 0xB0, 2, 127}}, 0.05);
+        check(std::fabs(p.get(p.find("Chord")) - 1.0) < 0.01, "CC 2 at 127 puts the switch Chord on its last position");
+    }
+
     std::printf(fails ? "%d FAILED\n" : "ALL PASSED (0 failures)\n", fails);
     return fails ? 1 : 0;
 }

@@ -116,6 +116,50 @@ Then 50 more:
 
 INIT comes last. The programs are levelled to the same loudness (their loudest 100 ms within 3 dB).
 
+## MIDI controllers
+
+Noema answers MIDI CC messages: the control moves on screen and in the sound, and the MPC's parameter display follows. A
+switch takes its position from an equal part of 0 to 127. Where the MIDI specification has a standard number for the
+job, Noema uses it (5 portamento, 7 volume, 71 resonance, 74 cutoff, 73/75/72 VCA attack/decay/release, 76 and 78 LFO 1 rate and delay, 94 OSC 2 pitch, 91, 92, 93 and 95 the four effect mixes); the other controls sit on numbers it leaves undefined or general purpose.
+
+| CC | Control | | CC | Control |
+|---|---|---|---|---|
+| 2 | Chord (switch) | | 81 | VCF Sustain |
+| 3 | OSC2 Level | | 82 | VCF Release |
+| 4 | Poly Chord (switch) | | 83 | Mod Attack |
+| 5 | Portamento | | 85 | Mod Decay |
+| 7 | Volume | | 86 | Mod Sustain |
+| 9 | Noise Level | | 87 | Mod Release |
+| 14 | OSC1 Saw (switch) | | 89 | LFO2 Rate |
+| 15 | OSC1 Square (switch) | | 90 | LFO2 Delay |
+| 16 | OSC2 Sync (switch) | | 91 | FX1 Mix |
+| 17 | Unison Detune | | 92 | FX2 Mix |
+| 18 | OSC1 Pitch Mod | | 93 | FX3 Mix |
+| 19 | OSC1 PWM | | 94 | OSC2 Pitch |
+| 20 | OSC2 Pitch Mod | | 95 | FX4 Mix |
+| 21 | OSC2 Tone Mod | | 102 | Octave |
+| 22 | VCF Env | | 103 | Bend Range |
+| 23 | VCF LFO | | 104 | OSC1 Range (switch) |
+| 24 | VCF Kybd | | 105 | OSC2 Range (switch) |
+| 25 | 2 Pole (switch) | | 106 | Drift |
+| 26 | Env Invert (switch) | | 107 | Key Reset (switch) |
+| 27 | VCA Level | | 108 | LFO1 Wave (switch) |
+| 28 | HPF Freq | | 109 | LFO2 Wave (switch) |
+| 29 | Boost (switch) | | 110 | VCF Velocity |
+| 30 | VCA Sustain | | 111 | VCA Velocity |
+| 31 | VCF Attack | | 112 | Pan Spread |
+| 71 | VCF Res | | 113 | Voice Mode (switch) |
+| 72 | VCA Release | | 114 | Arp On (switch) |
+| 73 | VCA Attack | | 115 | Arp Rate |
+| 74 | VCF Freq | | 116 | Arp Gate |
+| 75 | VCA Decay | | 117 | Arp Mode (switch) |
+| 76 | LFO1 Rate | | 118 | Arp Octaves |
+| 78 | LFO1 Delay | | 119 | Hold (switch) |
+| 80 | VCF Decay | | | |
+
+Also, as before: the mod wheel (CC 1), sustain (CC 64), pitch bend, aftertouch, program change and all notes off. Controls not in the table (the program, the patch bay's sources and destinations, the effects' types, the
+sequencer's buttons) are for the MPC's own automation.
+
 ## Differences from the hardware
 
 - 8 voices (the hardware has 12), so the MPC's processor has room: eight voices and two effects take about 5 % of
@@ -135,6 +179,15 @@ sh tests/run.sh             # every program, tuning, aliasing, voices, filter, e
 - `tools/make_skin.py` draws the pages.
 - `tests/params.lock` keeps the parameters' numbers: new parameters go at the end.
 - `build/tests/plugin_test build/native/noema.so --levels > src/program_levels.h` levels the programs again.
+
+## Changes
+
+**1.1.0**
+- MIDI CC control: 63 controllers move the panel's knobs and switches, with the standard numbers where the MIDI specification has one. The screen and the MPC's parameter display follow. See "MIDI controllers".
+- A CC that arrives in the middle of an audio buffer takes effect at once, not at the next buffer.
+- The parameters are unchanged (same numbers): projects saved with earlier versions load as they were.
+
+Earlier versions: see the GitHub releases.
 
 ## Licence
 
